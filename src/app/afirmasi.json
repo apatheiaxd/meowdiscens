@@ -1,0 +1,337 @@
+{
+ "catatan": "Kalimat penyemangat harian (#53). Ditulis tangan, tanpa AI. terbit:false = MENUNGGU TINJAUAN PEMILIK, tidak dikirim ke aplikasi. {n} diisi angka kemajuan 7 hari terakhir dan hanya dipakai bila lebih dari nol.",
+ "kalimat": [
+  {
+   "id": "s01",
+   "teks": "Rebut kembali apimu, satu halaman dulu.",
+   "terbit": false
+  },
+  {
+   "id": "s02",
+   "teks": "Kamu tidak perlu mulai besar. Kamu cukup mulai.",
+   "terbit": false
+  },
+  {
+   "id": "s03",
+   "teks": "Yang kamu pahami hari ini tidak bisa diambil siapa pun.",
+   "terbit": false
+  },
+  {
+   "id": "s04",
+   "teks": "Pelan juga maju.",
+   "terbit": false
+  },
+  {
+   "id": "s05",
+   "teks": "Satu catatan jujur lebih berharga daripada sepuluh yang disalin.",
+   "terbit": false
+  },
+  {
+   "id": "s06",
+   "teks": "Bingung itu tanda kamu sedang di tempat yang baru.",
+   "terbit": false
+  },
+  {
+   "id": "s07",
+   "teks": "Apimu tidak padam. Ia hanya menunggu ditiup.",
+   "terbit": false
+  },
+  {
+   "id": "s08",
+   "teks": "Hari ini cukup satu hal yang kamu mengerti betul.",
+   "terbit": false
+  },
+  {
+   "id": "s09",
+   "teks": "Kamu sudah pernah melewati yang lebih sulit dari ini.",
+   "terbit": false
+  },
+  {
+   "id": "s10",
+   "teks": "Belajar bukan lomba. Tidak ada yang sedang mengejarmu.",
+   "terbit": false
+  },
+  {
+   "id": "s11",
+   "teks": "Tulis dengan bahasamu sendiri. Di situlah pahamnya.",
+   "terbit": false
+  },
+  {
+   "id": "s12",
+   "teks": "Rasa ingin tahumu adalah hal terbaik yang kamu bawa.",
+   "terbit": false
+  },
+  {
+   "id": "s13",
+   "teks": "Salah hari ini adalah jawaban benar minggu depan.",
+   "terbit": false
+  },
+  {
+   "id": "s14",
+   "teks": "Kamu berhak bangga pada langkah kecil.",
+   "terbit": false
+  },
+  {
+   "id": "s15",
+   "teks": "Ambil napas. Lalu ambil satu topik.",
+   "terbit": false
+  },
+  {
+   "id": "s16",
+   "teks": "Yang sulit hari ini akan terasa biasa nanti.",
+   "terbit": false
+  },
+  {
+   "id": "s17",
+   "teks": "Kamu tidak tertinggal. Kamu punya jalurmu sendiri.",
+   "terbit": false
+  },
+  {
+   "id": "s18",
+   "teks": "Pertanyaan yang bagus sudah setengah jawaban.",
+   "terbit": false
+  },
+  {
+   "id": "s19",
+   "teks": "Istirahat juga bagian dari belajar.",
+   "terbit": false
+  },
+  {
+   "id": "s20",
+   "teks": "Setiap ahli pernah tidak tahu apa-apa tentang bidangnya.",
+   "terbit": false
+  },
+  {
+   "id": "s21",
+   "teks": "Tidak harus sempurna untuk layak ditulis.",
+   "terbit": false
+  },
+  {
+   "id": "s22",
+   "teks": "Kamu sedang membangun sesuatu yang tahan lama.",
+   "terbit": false
+  },
+  {
+   "id": "s23",
+   "teks": "Lima belas menit yang utuh sudah berarti.",
+   "terbit": false
+  },
+  {
+   "id": "s24",
+   "teks": "Percaya pada prosesmu, juga saat hasilnya belum terlihat.",
+   "terbit": false
+  },
+  {
+   "id": "s25",
+   "teks": "Kamu lebih mampu daripada yang kamu kira pagi ini.",
+   "terbit": false
+  },
+  {
+   "id": "s26",
+   "teks": "Biarkan rasa penasaran yang memimpin hari ini.",
+   "terbit": false
+  },
+  {
+   "id": "s27",
+   "teks": "Mengulang bukan mundur. Mengulang itu menguatkan.",
+   "terbit": false
+  },
+  {
+   "id": "s28",
+   "teks": "Satu paragraf hari ini, satu pemahaman seumur hidup.",
+   "terbit": false
+  },
+  {
+   "id": "s29",
+   "teks": "Kamu boleh mulai lagi sesering yang kamu mau.",
+   "terbit": false
+  },
+  {
+   "id": "s30",
+   "teks": "Yang penting bukan cepat, tetapi tetap jalan.",
+   "terbit": false
+  },
+  {
+   "id": "s31",
+   "teks": "Pikiranmu layak diberi waktu.",
+   "terbit": false
+  },
+  {
+   "id": "s32",
+   "teks": "Hal yang membuatmu penasaran biasanya hal yang tepat.",
+   "terbit": false
+  },
+  {
+   "id": "s33",
+   "teks": "Tulisanmu tidak harus indah. Cukup jujur.",
+   "terbit": false
+  },
+  {
+   "id": "s34",
+   "teks": "Apa pun yang kamu pelajari, kamu melakukannya untuk dirimu.",
+   "terbit": false
+  },
+  {
+   "id": "s35",
+   "teks": "Hari yang biasa pun bisa punya satu pemahaman baru.",
+   "terbit": false
+  },
+  {
+   "id": "s36",
+   "teks": "Kamu tidak perlu izin siapa pun untuk menjadi pintar.",
+   "terbit": false
+  },
+  {
+   "id": "s37",
+   "teks": "Semangat datang dan pergi. Kebiasaan kecil yang menetap.",
+   "terbit": false
+  },
+  {
+   "id": "s38",
+   "teks": "Coba satu topik yang kamu suka dulu.",
+   "terbit": false
+  },
+  {
+   "id": "s39",
+   "teks": "Memahami satu hal dengan dalam lebih baik daripada mengenal sepuluh hal.",
+   "terbit": false
+  },
+  {
+   "id": "s40",
+   "teks": "Kamu sudah di sini. Itu bagian tersulitnya.",
+   "terbit": false
+  },
+  {
+   "id": "s41",
+   "teks": "Api kecil tetap api.",
+   "terbit": false
+  },
+  {
+   "id": "s42",
+   "teks": "Otakmu sedang bekerja, juga saat kamu merasa buntu.",
+   "terbit": false
+  },
+  {
+   "id": "s43",
+   "teks": "Beri dirimu kesempatan yang sama seperti yang kamu berikan pada orang lain.",
+   "terbit": false
+  },
+  {
+   "id": "s44",
+   "teks": "Tidak tahu hari ini berarti ada yang bisa ditemukan.",
+   "terbit": false
+  },
+  {
+   "id": "s45",
+   "teks": "Kamu boleh lambat dan tetap hebat.",
+   "terbit": false
+  },
+  {
+   "id": "s46",
+   "teks": "Jelaskan pada dirimu sendiri seolah kamu sedang bercerita.",
+   "terbit": false
+  },
+  {
+   "id": "s47",
+   "teks": "Yang kamu tanam di kepala tidak pernah sia-sia.",
+   "terbit": false
+  },
+  {
+   "id": "s48",
+   "teks": "Satu soal lagi, lalu istirahat dengan tenang.",
+   "terbit": false
+  },
+  {
+   "id": "s49",
+   "teks": "Percayalah, kamu sedang bertumbuh.",
+   "terbit": false
+  },
+  {
+   "id": "s50",
+   "teks": "Kerjakan yang ada di depanmu. Sisanya menyusul.",
+   "terbit": false
+  },
+  {
+   "id": "s51",
+   "teks": "Catatan hari ini akan berterima kasih dari masa depan.",
+   "terbit": false
+  },
+  {
+   "id": "s52",
+   "teks": "Kamu punya cara berpikir yang tidak dimiliki orang lain.",
+   "terbit": false
+  },
+  {
+   "id": "s53",
+   "teks": "Mulai dari yang mudah. Keberanian menyusul.",
+   "terbit": false
+  },
+  {
+   "id": "s54",
+   "teks": "Tidak semua hari harus penuh. Hari ini cukup hadir.",
+   "terbit": false
+  },
+  {
+   "id": "s55",
+   "teks": "Kamu bisa memahami hal yang dulu terasa mustahil.",
+   "terbit": false
+  },
+  {
+   "id": "s56",
+   "teks": "Ketekunanmu lebih kuat daripada bakat siapa pun.",
+   "terbit": false
+  },
+  {
+   "id": "s57",
+   "teks": "Baca pelan, pahami dalam, tulis singkat.",
+   "terbit": false
+  },
+  {
+   "id": "s58",
+   "teks": "Setiap jawaban salah menunjukkan arah.",
+   "terbit": false
+  },
+  {
+   "id": "s59",
+   "teks": "Jaga apimu. Dunia butuh orang yang mau mengerti.",
+   "terbit": false
+  },
+  {
+   "id": "s60",
+   "teks": "Hari ini milikmu. Isi dengan satu hal yang kamu suka.",
+   "terbit": false
+  }
+ ],
+ "angka": [
+  {
+   "id": "t1",
+   "jenis": "topik",
+   "teks": "Minggu ini kamu menyelesaikan {n} topik. Semuanya hasil kerjamu sendiri.",
+   "terbit": false
+  },
+  {
+   "id": "t2",
+   "jenis": "topik",
+   "teks": "Sudah {n} topik minggu ini. Apimu menyala.",
+   "terbit": false
+  },
+  {
+   "id": "t3",
+   "jenis": "topik",
+   "teks": "{n} topik selesai dalam tujuh hari terakhir. Lihat sejauh apa kamu sudah berjalan.",
+   "terbit": false
+  },
+  {
+   "id": "c1",
+   "jenis": "catatan",
+   "teks": "Minggu ini kamu menulis {n} catatan. Pikiranmu sedang bekerja.",
+   "terbit": false
+  },
+  {
+   "id": "c2",
+   "jenis": "catatan",
+   "teks": "Ada {n} tulisan baru darimu minggu ini. Itu bukan hal kecil.",
+   "terbit": false
+  }
+ ]
+}

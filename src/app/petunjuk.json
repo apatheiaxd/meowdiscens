@@ -1,0 +1,36 @@
+{
+  "umum": [
+    "Menu ada di kiri (di HP lewat tombol garis tiga). Tema terang atau gelap diganti lewat tombol di kanan atas.",
+    "Alurnya: pilih topik di Belajar, pelajari di mana saja, tekan Tulis hasil. Tulisan itu jadi bahan soal di Assessment, catatan rapi di Raw dan Visual, serta angka di Penilaian.",
+    "Bacaan: tekan Tambah berkas. Halamannya harus terbuka supaya berkas disiapkan, lalu AI menamainya. Daftarnya urut: sedang dibaca, sedang diperiksa, belum dibaca, terbaca. Menutup berkas di halaman terakhir menandainya Terbaca. Terbaca tetap terlihat di bawah; Arsip menyembunyikan. Ada kotak cari judul atau penulis di atas daftarnya.",
+    "Audio: tempel tautan lalu tekan Unduh, atau tekan Tambah berkas. Pemutarnya di atas daftar: mundur atau maju 15 detik, kecepatan, dan letaknya diingat. Tetap berbunyi saat pindah halaman atau layar HP mati. Batasnya 200 MB per berkas dan 3 GB per akun.",
+    "Penilaian: kotak hijau per hari menunjukkan banyaknya tulisan; tekan satu kotak untuk melihat tulisan hari itu."
+  ],
+  "masalah": [
+    {
+      "gejala": "soal, catatan rapi, atau nilai belum muncul",
+      "sebab": "AI mengerjakannya bergiliran; bila AI istirahat atau jatah hari ini habis, dilanjutkan sendiri",
+      "lakukan": "tunggu; tulisannya sudah tersimpan"
+    },
+    {
+      "gejala": "berkas lama berstatus Sedang diperiksa",
+      "sebab": "pembaca gambar gratis punya jatah harian dan sering penuh; halamannya juga harus pernah terbuka",
+      "lakukan": "biarkan Meowdiscens terbuka; berkasnya sudah bisa dibaca bila berupa PDF"
+    },
+    {
+      "gejala": "berkas ditolak",
+      "sebab": "tempat penuh, ukurannya terlalu besar, jenisnya tidak diterima, atau sudah ada",
+      "lakukan": "baca pesan di baris berkas itu; hapus yang tidak dipakai bila penuh"
+    },
+    {
+      "gejala": "tulisan belum terkirim",
+      "sebab": "perangkat sedang tanpa sambungan",
+      "lakukan": "buka halaman Kiriman; dikirim sendiri saat tersambung"
+    },
+    {
+      "gejala": "audio dari tautan gagal diunduh",
+      "sebab": "situsnya menolak karena meminta login (YouTube hampir selalu, Instagram kadang), isinya sudah dihapus, atau situsnya belum didukung",
+      "lakukan": "baca sebabnya di baris audio itu; bila ditolak, unduh di perangkat sendiri lalu tekan Tambah berkas"
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+ "catatan": "Isi tur panduan (#52). Ditulis tangan, tanpa AI. terbit:false = MENUNGGU TINJAUAN PEMILIK, tidak dikirim ke aplikasi. versi dinaikkan bila isinya berubah berarti.",
+ "versi": 1,
+ "langkah": [
+  {
+   "id": "belajar",
+   "halaman": "belajar",
+   "versi": 1,
+   "awal": 1,
+   "judul": "Learning List",
+   "fungsi": "Daftar hal yang ingin kamu pelajari, beberapa sekaligus.",
+   "cara": "Pilih satu topik, pelajari di mana saja, lalu tekan Tulis hasil dan tulis pemahamanmu dengan kata-katamu sendiri.",
+   "manfaat": "Kamu tahu apa yang dipelajari berikutnya, dan setiap topik yang selesai meninggalkan catatan.",
+   "terbit": false
+  },
+  {
+   "id": "belajar.bebas",
+   "halaman": "belajar",
+   "versi": 1,
+   "awal": 2,
+   "judul": "Tulis Hasil Belajar",
+   "fungsi": "Tempat menulis apa pun yang baru kamu pahami, walau tidak ada di Learning List.",
+   "cara": "Tekan Tulis Hasil Belajar di halaman Belajar, tulis, lalu simpan. Bisa tanpa internet.",
+   "manfaat": "Tulisanmu menjadi bahan untuk soal dan catatan rapi.",
+   "terbit": false
+  },
+  {
+   "id": "assessment.kuis",
+   "halaman": "assessment",
+   "versi": 1,
+   "awal": 3,
+   "judul": "Kuis",
+   "fungsi": "Soal pilihan ganda yang dibuat dari catatanmu sendiri.",
+   "cara": "Tekan Play, atur waktu dan bidangnya, lalu mulai. Soal yang keliru bisa dilaporkan di akhir sesi.",
+   "manfaat": "Kamu cepat tahu mana yang sudah melekat dan mana yang belum.",
+   "terbit": false
+  },
+  {
+   "id": "raw",
+   "halaman": "raw",
+   "versi": 1,
+   "awal": 4,
+   "judul": "Raw dan Polished",
+   "fungsi": "Raw adalah tulisanmu apa adanya. Polished adalah versi rapinya, disusun AI hanya dari tulisanmu.",
+   "cara": "Buka Raw untuk melihat semua tulisanmu. Buka Visual untuk melihat Polished dan hubungannya.",
+   "manfaat": "Tulisan aslimu tidak pernah diubah, dan kamu tetap punya versi yang enak dibaca.",
+   "terbit": false
+  },
+  {
+   "id": "inbox",
+   "halaman": "inbox",
+   "versi": 1,
+   "awal": 5,
+   "judul": "Inbox",
+   "fungsi": "Pesan untukmu, termasuk paket pertanyaan untuk Learning List.",
+   "cara": "Buka pesan paket lalu tekan Tambahkan ke Learning List.",
+   "manfaat": "Kamu yang memutuskan apa yang masuk.",
+   "terbit": false
+  },
+  {
+   "id": "belajar.fokus",
+   "halaman": "belajar",
+   "versi": 1,
+   "awal": null,
+   "judul": "Focus Mode",
+   "fungsi": "Mendahulukan topik dan soal dari bidang yang sedang kamu dalami.",
+   "cara": "Buka Bidang, tekan Fokus di bidang yang kamu pilih, lalu nyalakan Focus Mode.",
+   "manfaat": "Learning List dan soal tidak loncat-loncat saat kamu ingin mendalami satu bidang.",
+   "terbit": false
+  },
+  {
+   "id": "belajar.manual",
+   "halaman": "belajar",
+   "versi": 1,
+   "awal": null,
+   "judul": "Input Manual",
+   "fungsi": "Mengubah daftar materi yang panjang menjadi topik Learning List.",
+   "cara": "Tekan Input Manual, tempel silabus atau daftar bernomor, lalu centang topik yang mau ditambahkan.",
+   "manfaat": "Satu silabus menjadi puluhan topik tanpa mengetik satu per satu.",
+   "terbit": false
+  },
+  {
+   "id": "assessment.latihan",
+   "halaman": "assessment",
+   "versi": 1,
+   "awal": null,
+   "judul": "Latihan",
+   "fungsi": "Mengulang soal menjelang kamu lupa, dan mendahulukan yang paling sering salah.",
+   "cara": "Tekan Play lalu pilih Latihan. Soal yang salah kembali besok, yang benar makin jarang muncul.",
+   "manfaat": "Waktu belajarmu habis untuk yang belum melekat, bukan untuk yang sudah hafal.",
+   "terbit": false
+  },
+  {
+   "id": "assessment.esai",
+   "halaman": "assessment",
+   "versi": 1,
+   "awal": null,
+   "judul": "Adiksimba",
+   "fungsi": "Pertanyaan apa, di mana, kapan, siapa, mengapa, dan bagaimana dari catatanmu sendiri, dijawab dengan tulisan.",
+   "cara": "Jawab dengan kata-katamu lalu kirim. Tekan Acak untuk mengganti urutan soal. Hasilnya muncul di Penilaian.",
+   "manfaat": "Melatih menjelaskan, bukan hanya mengenali jawaban.",
+   "terbit": false
+  },
+  {
+   "id": "debat",
+   "halaman": "debat",
+   "versi": 1,
+   "awal": null,
+   "judul": "Debat",
+   "fungsi": "Berlatih mempertahankan pendapat melawan AI.",
+   "cara": "Tulis mosinya, pilih peran dan lama giliran, lalu mulai. Kamu bisa menyerah kapan saja.",
+   "manfaat": "Kamu terbiasa menyusun alasan dan menjawab bantahan. Debat tidak masuk ke catatan belajarmu.",
+   "terbit": false
+  },
+  {
+   "id": "bacaan",
+   "halaman": "bacaan",
+   "versi": 1,
+   "awal": null,
+   "judul": "Bacaan",
+   "fungsi": "Tempat menyimpan dan membaca buku, jurnal, dan bahan kuliah.",
+   "cara": "Tekan Tambah berkas. Namanya dirapikan sendiri dari judul, penulis, dan tahunnya. Tekan namanya untuk membaca.",
+   "manfaat": "Berkas yang sama tidak tersimpan dua kali, kamu melanjutkan dari halaman terakhir, dan lama membacanya masuk Penilaian.",
+   "terbit": false
+  },
+  {
+   "id": "cari",
+   "halaman": "cari",
+   "versi": 1,
+   "awal": null,
+   "judul": "Cari",
+   "fungsi": "Mencari di topik, Raw, dan Polished sekaligus.",
+   "cara": "Ketik paling sedikit dua huruf. Awalan kata sudah cukup, dan huruf besar atau kecil tidak berpengaruh.",
+   "manfaat": "Catatan lama mudah ditemukan lagi, dan topik bisa langsung diselesaikan dari hasil pencarian.",
+   "terbit": false
+  },
+  {
+   "id": "penilaian",
+   "halaman": "penilaian",
+   "versi": 1,
+   "awal": null,
+   "judul": "Penilaian",
+   "fungsi": "Semua soal yang pernah kamu jawab beserta hasilnya, jumlah tulisanmu per hari, dan lama membacamu.",
+   "cara": "Tekan satu hasil untuk menyaring, lalu buka soalnya. Di dalamnya ada jawabanmu, poin yang sudah dan belum kena, dan kritik dari AI.",
+   "manfaat": "Kamu tahu apa yang kurang dari jawabanmu dan cara memperbaikinya.",
+   "terbit": false
+  },
+  {
+   "id": "visual",
+   "halaman": "visual",
+   "versi": 1,
+   "awal": null,
+   "judul": "Visual",
+   "fungsi": "Peta catatanmu: titik adalah catatan, garis adalah kaitan.",
+   "cara": "Geser dan perbesar petanya, ketuk satu titik untuk membaca isinya, dan pindah antara RAW dan POLISHED.",
+   "manfaat": "Kamu melihat bidang yang sudah rapat dan yang masih kosong.",
+   "terbit": false
+  },
+  {
+   "id": "bidang",
+   "halaman": "bidang",
+   "versi": 1,
+   "awal": null,
+   "judul": "Bidang",
+   "fungsi": "Semua bidang di satu tempat, beserta deskripsi dan jumlah topiknya.",
+   "cara": "Ketik nama, lalu tulis deskripsinya; tanpa deskripsi, namanya belum menjadi bidang. Nama temuan AI ditanyakan dulu di Learning List, dan jawabanmu menjadi deskripsinya.",
+   "manfaat": "Topikmu terkelompok dengan nama yang kamu pilih sendiri.",
+   "terbit": false
+  },
+  {
+   "id": "kiriman",
+   "halaman": "kiriman",
+   "versi": 1,
+   "awal": null,
+   "judul": "Kiriman",
+   "fungsi": "Daftar perubahan yang menunggu dikirim, sudah terkirim, atau ditolak.",
+   "cara": "Biasanya tidak perlu dibuka. Bila ada yang ditolak, teksnya masih ada di sini dan bisa disalin.",
+   "manfaat": "Kamu yakin tidak ada tulisan yang hilang saat internet putus.",
+   "terbit": false
+  },
+  {
+   "id": "lainnya",
+   "halaman": "lainnya",
+   "versi": 1,
+   "awal": null,
+   "judul": "Lainnya",
+   "fungsi": "Pengaturan, daftar perangkat, dan keluar.",
+   "cara": "Ubah jumlah topik yang tampil, izin rangkuman, atau keluarkan perangkat yang tidak kamu kenal.",
+   "manfaat": "Kamu yang memegang kendali atas akun dan datamu.",
+   "terbit": false
+  },
+  {
+   "id": "lainnya.izin",
+   "halaman": "lainnya",
+   "versi": 1,
+   "awal": null,
+   "judul": "Izinkan developer melihat data",
+   "fungsi": "Mengatur apakah developer boleh membaca isi datamu di konsol.",
+   "cara": "Buka Pengaturan, nyalakan saklarnya, lalu tekan Simpan pengaturan. Matikan kapan saja; isinya langsung tertutup lagi.",
+   "manfaat": "Kamu yang menentukan kapan catatanmu boleh dibaca, misalnya saat minta dibantu memeriksa sesuatu.",
+   "terbit": false
+  },
+  {
+   "id": "lainnya.reset",
+   "halaman": "lainnya",
+   "versi": 1,
+   "awal": null,
+   "judul": "Reset",
+   "fungsi": "Membersihkan satu bagian data, atau semuanya, tanpa mengeluarkanmu dari akun.",
+   "cara": "Buka Pengaturan, tekan Reset di bagian yang dimaksud, baca apa yang hilang, lalu tekan lagi untuk menjalankannya.",
+   "manfaat": "Kamu bisa mulai lagi dari kosong, dan masih bisa membatalkannya selama tujuh hari.",
+   "terbit": false
+  },
+  {
+   "id": "audio",
+   "halaman": "audio",
+   "versi": 1,
+   "awal": null,
+   "judul": "Audio",
+   "fungsi": "Tempat menyimpan dan mendengar rekaman, kuliah, atau podcast.",
+   "cara": "Tempel tautan lalu tekan Unduh, atau tekan Tambah berkas. Tekan judulnya untuk mendengar.",
+   "manfaat": "Kamu bisa belajar sambil mengerjakan hal lain, dan selalu lanjut dari letak terakhir.",
+   "terbit": false
+  },
+  {
+   "id": "asisten",
+   "halaman": "lainnya",
+   "versi": 1,
+   "awal": null,
+   "judul": "Asisten",
+   "fungsi": "Menjawab cara pakai Meowdiscens dan mencarikan berkas atau catatanmu.",
+   "cara": "Tekan tombol percakapan di kanan bawah, tulis pertanyaannya, lalu kirim. Obrolannya hilang saat halaman ditutup.",
+   "manfaat": "Kamu tidak perlu mencari sendiri tombolnya di mana atau kenapa sesuatu belum muncul.",
+   "terbit": false
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+/*
+ * DESIGN FOUNDATION MEOWDISCENS WEB
+ * Sumber utama token visual: warna, tipografi, jarak, bentuk, elevasi, dan gerak.
+ * Susunan layar ada di tampilan/layar/*.tsx, gaya komponen ada di tampilan/gaya.css.
+ *
+ * Prinsip perubahan sesi 1:
+ * - Pertahankan identitas warna dan perilaku tema adaptif yang sudah ada.
+ * - Token baru melengkapi sistem, bukan memaksa perubahan visual besar.
+ * - Nama token lama dipertahankan agar komponen yang ada tetap kompatibel.
+ */
+:root {
+  /* Tipografi */
+  --huruf: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* Ukuran mengikuti GitHub (diukur 25 Des): keterangan 12, tombol 13, isi 14, judul halaman dan angka utama 16. */
+  --ukuran-dasar: 14px;
+  --tinggi-baris: 1.5;
+  --tinggi-baris-rapat: 1.3;
+  --tinggi-baris-lapang: 1.65;
+
+  --ukuran-teks-mini: 12px;
+  --ukuran-teks-kecil: 12px;
+  --ukuran-teks-menengah: 13px;
+  --ukuran-teks-sekunder: 13px;
+  --ukuran-teks-subjudul: 14px;
+  --ukuran-teks-badan: 14px;
+  --ukuran-teks-judul-bagian: 14px;
+  --ukuran-teks-judul-soal: 16px;
+  --ukuran-teks-judul-halaman: 16px;
+  --ukuran-teks-statistik: 16px;
+
+  --bobot-teks-normal: 400;
+  --bobot-teks-menengah: 500;
+  --bobot-teks-tebal: 600;
+  --bobot-teks-kuat: 600;
+
+  /* Jarak: 4, 8, 12, 16, 24, 32 */
+  --ruang-1: 4px;
+  --ruang-2: 8px;
+  --ruang-3: 12px;
+  --ruang-4: 16px;
+  --ruang-5: 16px;
+  --ruang-6: 24px;
+  --ruang-8: 24px;
+  --ruang-12: 32px;
+
+  /* Kontrol dan tata letak. Di HP tombol tampak 36 px; daerah tekannya 44 px (gaya.css, bagian Sentuhan). */
+  --tinggi-kontrol-minimal: 32px;
+  --tinggi-target-sentuh: 32px;
+  --tinggi-atas: 56px;
+  --lebar-navigasi: 224px;
+  --lebar-navigasi-ringkas: 57px;
+  --lebar-drawer: min(84vw, 300px);
+  --lapisan-scrim: rgba(15, 17, 21, 0.52);
+  --lebar-isi: 840px;
+  --lebar-isi-luas: 1160px;
+
+  /* Bentuk */
+  /* Sudut tajam. Yang tetap bulat hanya titik pada peta dan tanda memuat. */
+  --sudut-kecil: 0;
+  --sudut: 0;
+  --sudut-kartu: 0;
+  --sudut-bulat: 0;
+
+  /* Elevasi */
+  --bayangan-kartu: none;
+  --bayangan-mengambang: 0 4px 14px rgba(0, 0, 0, 0.25);
+
+  /* Gerak */
+  --durasi: 150ms;
+  --durasi-masuk: 200ms;
+  --kurva: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Warna semantik: tema terang */
+  --latar: #ffffff;
+  --permukaan: #ffffff;
+  --permukaan-subtil: #f4f5f7;
+  --kartu: var(--permukaan);
+  --teks: #14161a;
+  --redup: #5f6672;
+  --garis: #b4bbc6;
+  --batas: #d0d5dd;
+  --aksen: #14161a;
+  --aksen-lembut: #e6e8ec;
+  --aksen-teks: #ffffff;
+  --fokus: #14161a;
+  --galat: var(--merah);
+  --sorot: #b45309;
+  --sorot-teks: #ffffff;
+  --simpul: #6b7280;
+  --peta-latar: #ffffff;
+  --peta-nama: #1f2933;
+  --peta-tag: #3d4654;
+  --tulis-0: #eff2f5;
+  --tulis-1: #aceebb;
+  --tulis-2: #4ac26b;
+  --tulis-3: #2da44e;
+  --tulis-4: #116329;
+  --hijau: #15803d;
+  --merah: #c81e1e;
+  --biru: #1d4ed8;
+
+  /* Warna hanya dipakai bila punya arti; selain itu hitam-putih.
+   * hijau = benar atau berhasil, merah = salah, galat, atau menghapus, biru = proses sistem, kuning = perlu diperhatikan.
+   * --tulis-0 sampai --tulis-4: kotak per hari di Penilaian, tangga hijau GitHub. */
+  --status-berhasil: var(--hijau);
+  --status-gagal: var(--merah);
+  --status-peringatan: var(--sorot);
+  --status-proses: var(--biru);
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Warna semantik: tema gelap */
+    --latar: #121418;
+    --permukaan: #121418;
+    --permukaan-subtil: #1b1f27;
+    --kartu: var(--permukaan);
+    --teks: #e8eaed;
+    --redup: #9aa1ad;
+    --garis: #566070;
+    --batas: #3a414d;
+    --aksen: #f2f3f5;
+    --aksen-lembut: #2a2f38;
+    --aksen-teks: #121418;
+    --fokus: #f2f3f5;
+    --galat: var(--merah);
+  --hijau: #4ade80;
+  --merah: #f87171;
+  --biru: #60a5fa;
+  --sorot: #fbbf24;
+  --sorot-teks: #1f1300;
+    --simpul: #9ca3af;
+    --peta-latar: #0d0f13;
+    --peta-nama: #dbe2f2;
+    --peta-tag: #ccd5e6;
+    --tulis-0: #1b1f27;
+    --tulis-1: #033a16;
+    --tulis-2: #196c2e;
+    --tulis-3: #2ea043;
+    --tulis-4: #56d364;
+  }
+}
+
+/* Pilihan manual dari tombol tema mengungguli preferensi perangkat. */
+:root[data-tema="terang"] {
+  color-scheme: light;
+  --latar: #ffffff;
+  --permukaan: #ffffff;
+  --permukaan-subtil: #f4f5f7;
+  --kartu: var(--permukaan);
+  --teks: #14161a;
+  --redup: #5f6672;
+  --garis: #b4bbc6;
+  --batas: #d0d5dd;
+  --aksen: #14161a;
+  --aksen-lembut: #e6e8ec;
+  --aksen-teks: #ffffff;
+  --fokus: #14161a;
+  --galat: var(--merah);
+  --sorot: #b45309;
+  --sorot-teks: #ffffff;
+  --simpul: #6b7280;
+  --peta-latar: #ffffff;
+  --peta-nama: #1f2933;
+  --peta-tag: #3d4654;
+  --tulis-0: #eff2f5;
+  --tulis-1: #aceebb;
+  --tulis-2: #4ac26b;
+  --tulis-3: #2da44e;
+  --tulis-4: #116329;
+  --hijau: #15803d;
+  --merah: #c81e1e;
+  --biru: #1d4ed8;
+}
+
+:root[data-tema="gelap"] {
+  color-scheme: dark;
+  --latar: #121418;
+  --permukaan: #121418;
+  --permukaan-subtil: #1b1f27;
+  --kartu: var(--permukaan);
+  --teks: #e8eaed;
+  --redup: #9aa1ad;
+  --garis: #566070;
+  --batas: #3a414d;
+  --aksen: #f2f3f5;
+  --aksen-lembut: #2a2f38;
+  --aksen-teks: #121418;
+  --fokus: #f2f3f5;
+  --galat: var(--merah);
+  --hijau: #4ade80;
+  --merah: #f87171;
+  --biru: #60a5fa;
+  --sorot: #fbbf24;
+  --sorot-teks: #1f1300;
+  --simpul: #9ca3af;
+  --peta-latar: #0d0f13;
+  --peta-nama: #dbe2f2;
+  --peta-tag: #ccd5e6;
+  --tulis-0: #1b1f27;
+  --tulis-1: #033a16;
+  --tulis-2: #196c2e;
+  --tulis-3: #2ea043;
+  --tulis-4: #56d364;
+}
+
+@media (max-width: 899px), (pointer: coarse) {
+  :root {
+    --tinggi-kontrol-minimal: 36px;
+    --tinggi-target-sentuh: 36px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --durasi: 0ms;
+    --durasi-masuk: 0ms;
+  }
+}
